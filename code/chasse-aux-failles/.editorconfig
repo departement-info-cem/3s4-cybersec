@@ -1,0 +1,6 @@
+root = true
+
+[*.cs]
+# Fait de l'injection SQL (CA2100) un AVERTISSEMENT visible à la compilation.
+# Désactivée par défaut dans .NET : c'est elle qui révèle les requêtes à risque.
+dotnet_diagnostic.CA2100.severity = warning

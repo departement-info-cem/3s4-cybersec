@@ -17,6 +17,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     medusa \
     nmap \
     zenmap \
+    # --- Outil 3.7 (injection SQL) ---
+    sqlmap \
     openssh-client \
     wordlists \
     iputils-ping \
