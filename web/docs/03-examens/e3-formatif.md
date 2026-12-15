@@ -30,7 +30,7 @@ Faites la partie théorique sur papier, sans ordinateur, avant de consulter le [
 | bcrypt | |
 | Hexadécimal | |
 
-**b)** Pourquoi ne devrait-on pas **hacher** avec `bcrypt` un numéro d'assurance sociale que l'application doit pouvoir réafficher à l'utilisateur dans son profil? (1 point)
+**b)** Pourquoi ne devrait-on pas **hacher** avec `bcrypt` un numéro d'assurance sociale que l'application doit pouvoir réafficher à l'utilisateur dans son profil? (2 points)
 
 
 ### 2. Hachage des mots de passe (2 points) {#theorie-2}
