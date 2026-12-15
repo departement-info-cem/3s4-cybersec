@@ -86,7 +86,7 @@ Pour chaque correctif proposé, indiquez s'il s'agit d'un **correctif valide** q
 ## Partie 2: Pratique
 
 Fichiers nécessaires:
-- [CoffreNotes.exe](https://github.com/departement-info-cem/3s4-cybersec/raw/refs/heads/main/stock/formatif3/CoffreNotes.exe) pour la question 1 (le **runtime .NET 8** doit être installé sur votre poste, déjà fait au cégep)
+- [CoffreNotes.exe](https://github.com/departement-info-cem/3s4-cybersec/raw/refs/heads/main/stock/formatif3/CoffreNotes.exe) pour la question 1 (**.NET 10** doit être installé sur votre poste, comme pour le TP3)
 - [code-journal-taches.zip](https://github.com/departement-info-cem/3s4-cybersec/releases/latest/download/code-journal-taches.zip), le projet `JournalTaches`, pour la question 2
 
 ### 1. Sécurité applicative et CyberChef (6 points) {#pratique-1}
